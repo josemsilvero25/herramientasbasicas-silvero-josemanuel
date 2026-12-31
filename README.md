@@ -13,8 +13,8 @@ Analizar cómo evolucionó el consumo de energía por habitante, qué relación 
 ## Pasos realizados
 1. Ingesta del CSV con pandas.
 2. Selección de columnas y países (sin agregados), período 1965–2022.
-3. Control de duplicados, nulos y outliers. No se imputaron datos.
-4. KPIs: kWh por persona, intensidad energética (kWh por USD de PBI) y participación renovable.
+3. Control de duplicados, nulos y outliers. No se imputaron datos; las filas con consumo cero se marcan como posibles faltantes.
+4. KPIs: kWh por persona, intensidad energética (kWh por USD de PBI) y participación renovable, con sus fórmulas definidas en el notebook.
 5. Gráficos con Matplotlib y Seaborn, y un panel resumen en Python (no está hecho en Power BI).
 
 ![Panel resumen](dashboard/resumen_dashboard_python.png)
